@@ -1,0 +1,46 @@
+{
+  "home": {
+    "title": "Componentes de Texto",
+    "sections": {
+      "display": {
+        "title": "Componentes de Pantalla",
+        "small": "Pantalla Pequeña",
+        "medium": "Pantalla Mediana",
+        "large": "Pantalla Grande"
+      },
+      "headline": {
+        "title": "Componentes de Encabezado",
+        "small": "Encabezado Pequeño",
+        "medium": "Encabezado Mediano",
+        "large": "Encabezado Grande"
+      },
+      "title": {
+        "title": "Componentes de Título",
+        "small": "Título Pequeño",
+        "medium": "Título Mediano",
+        "large": "Título Grande"
+      },
+      "body": {
+        "title": "Componentes de Cuerpo",
+        "small": "Cuerpo Pequeño",
+        "medium": "Cuerpo Mediano",
+        "large": "Cuerpo Grande",
+        "xlarge": "Cuerpo Extra Grande"
+      },
+      "label": {
+        "title": "Componentes de Etiqueta",
+        "medium": "Etiqueta Mediana",
+        "large": "Etiqueta Grande"
+      },
+      "button": {
+        "title": "Componentes de Texto de Botón",
+        "small": "Botón Pequeño",
+        "medium": "Botón Mediano"
+      },
+      "special": {
+        "title": "Componentes Especiales",
+        "overline": "TEXTO DE LÍNEA SUPERIOR"
+      }
+    }
+  }
+}

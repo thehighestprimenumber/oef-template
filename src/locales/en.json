@@ -1,0 +1,46 @@
+{
+  "home": {
+    "title": "Text Components",
+    "sections": {
+      "display": {
+        "title": "Display Components",
+        "small": "Display Small",
+        "medium": "Display Medium",
+        "large": "Display Large"
+      },
+      "headline": {
+        "title": "Headline Components",
+        "small": "Headline Small",
+        "medium": "Headline Medium",
+        "large": "Headline Large"
+      },
+      "title": {
+        "title": "Title Components",
+        "small": "Title Small",
+        "medium": "Title Medium",
+        "large": "Title Large"
+      },
+      "body": {
+        "title": "Body Components",
+        "small": "Body Small",
+        "medium": "Body Medium",
+        "large": "Body Large",
+        "xlarge": "Body XLarge"
+      },
+      "label": {
+        "title": "Label Components",
+        "medium": "Label Medium",
+        "large": "Label Large"
+      },
+      "button": {
+        "title": "Button Text Components",
+        "small": "Button Small",
+        "medium": "Button Medium"
+      },
+      "special": {
+        "title": "Special Components",
+        "overline": "OVERLINE TEXT"
+      }
+    }
+  }
+}

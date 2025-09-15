@@ -1,0 +1,46 @@
+{
+  "home": {
+    "title": "Componentes de Texto",
+    "sections": {
+      "display": {
+        "title": "Componentes de Exibição",
+        "small": "Exibição Pequena",
+        "medium": "Exibição Média",
+        "large": "Exibição Grande"
+      },
+      "headline": {
+        "title": "Componentes de Cabeçalho",
+        "small": "Cabeçalho Pequeno",
+        "medium": "Cabeçalho Médio",
+        "large": "Cabeçalho Grande"
+      },
+      "title": {
+        "title": "Componentes de Título",
+        "small": "Título Pequeno",
+        "medium": "Título Médio",
+        "large": "Título Grande"
+      },
+      "body": {
+        "title": "Componentes de Corpo",
+        "small": "Corpo Pequeno",
+        "medium": "Corpo Médio",
+        "large": "Corpo Grande",
+        "xlarge": "Corpo Extra Grande"
+      },
+      "label": {
+        "title": "Componentes de Rótulo",
+        "medium": "Rótulo Médio",
+        "large": "Rótulo Grande"
+      },
+      "button": {
+        "title": "Componentes de Texto de Botão",
+        "small": "Botão Pequeno",
+        "medium": "Botão Médio"
+      },
+      "special": {
+        "title": "Componentes Especiais",
+        "overline": "TEXTO DE LINHA SUPERIOR"
+      }
+    }
+  }
+}
